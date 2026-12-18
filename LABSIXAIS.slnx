@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LABSIXAIS.csproj" Id="05837e83-35dd-485e-af6d-051f17d514bd">
+    <Platform Solution="*|x86" Project="x86" />
+  </Project>
+</Solution>

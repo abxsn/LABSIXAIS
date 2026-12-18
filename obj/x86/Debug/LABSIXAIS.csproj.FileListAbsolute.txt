@@ -1,0 +1,14 @@
+C:\Users\000\source\repos\LABSIXAIS\bin\x86\Debug\LABSIXAIS.exe.config
+C:\Users\000\source\repos\LABSIXAIS\bin\x86\Debug\LABSIXAIS.exe
+C:\Users\000\source\repos\LABSIXAIS\bin\x86\Debug\LABSIXAIS.pdb
+C:\Users\000\source\repos\LABSIXAIS\obj\x86\Debug\LABSIXAIS.csproj.AssemblyReference.cache
+C:\Users\000\source\repos\LABSIXAIS\obj\x86\Debug\LABSIXAIS.Form1.resources
+C:\Users\000\source\repos\LABSIXAIS\obj\x86\Debug\LABSIXAIS.Properties.Resources.resources
+C:\Users\000\source\repos\LABSIXAIS\obj\x86\Debug\LABSIXAIS.csproj.GenerateResource.cache
+C:\Users\000\source\repos\LABSIXAIS\obj\x86\Debug\LABSIXAIS.csproj.CoreCompileInputs.cache
+C:\Users\000\source\repos\LABSIXAIS\obj\x86\Debug\LABSIXAIS.exe
+C:\Users\000\source\repos\LABSIXAIS\obj\x86\Debug\LABSIXAIS.pdb
+C:\Users\000\source\repos\LABSIXAIS\obj\x86\Debug\LABSIXAIS.Form2.resources
+C:\Users\000\source\repos\LABSIXAIS\obj\x86\Debug\LABSIXAIS.AchievementsList.resources
+C:\Users\000\source\repos\LABSIXAIS\obj\x86\Debug\LABSIXAIS.EmployeesList.resources
+C:\Users\000\source\repos\LABSIXAIS\obj\x86\Debug\LABSIXAIS.EditForm.resources

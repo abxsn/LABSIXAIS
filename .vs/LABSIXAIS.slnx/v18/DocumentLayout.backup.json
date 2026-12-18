@@ -1,0 +1,537 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|c:\\users\\000\\source\\repos\\labsixais\\editform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:editform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\employeeslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:employeeslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\employeedecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:employeedecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|c:\\users\\000\\source\\repos\\labsixais\\editform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:editform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|c:\\users\\000\\source\\repos\\labsixais\\editform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:editform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\employeeslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:employeeslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\engineer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:engineer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\achievementslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:achievementslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|c:\\users\\000\\source\\repos\\labsixais\\academicdegree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:academicdegree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|c:\\users\\000\\source\\repos\\labsixais\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\achievementslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:achievementslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\intermediateenglishcertificate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:intermediateenglishcertificate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\gazprombank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:gazprombank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\ibankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:ibankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\achievementslist.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:achievementslist.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\sberbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:sberbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\employeeslist.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:employeeslist.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\form2.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:form2.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|C:\\Users\\000\\source\\repos\\LABSIXAIS\\scientist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05837E83-35DD-485E-AF6D-051F17D514BD}|LABSIXAIS.csproj|solutionrelative:scientist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeesList.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EmployeesList.cs",
+              "RelativeDocumentMoniker": "EmployeesList.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EmployeesList.cs",
+              "RelativeToolTip": "EmployeesList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:33:45.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Employee.cs",
+              "RelativeToolTip": "Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T18:11:05.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EmployeeDecorator.cs",
+              "RelativeDocumentMoniker": "EmployeeDecorator.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EmployeeDecorator.cs",
+              "RelativeToolTip": "EmployeeDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T19:36:46.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:30:45.346Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:28:06.278Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:22:44.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditForm.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EditForm.cs",
+              "RelativeDocumentMoniker": "EditForm.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EditForm.cs*",
+              "RelativeToolTip": "EditForm.cs*",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T05:41:42.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EditForm.Designer.cs",
+              "RelativeDocumentMoniker": "EditForm.Designer.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EditForm.Designer.cs",
+              "RelativeToolTip": "EditForm.Designer.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAswIQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T05:47:34.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EditForm.cs",
+              "RelativeDocumentMoniker": "EditForm.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "EditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T05:41:06.006Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeesList.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EmployeesList.cs",
+              "RelativeDocumentMoniker": "EmployeesList.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EmployeesList.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "EmployeesList.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:33:04.001Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form2.cs",
+              "RelativeToolTip": "Form2.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:31:07.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form2.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form2.Designer.cs",
+              "RelativeDocumentMoniker": "Form2.Designer.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form2.Designer.cs",
+              "RelativeToolTip": "Form2.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:22:29.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Engineer.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Engineer.cs",
+              "RelativeDocumentMoniker": "Engineer.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Engineer.cs",
+              "RelativeToolTip": "Engineer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T18:23:12.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AchievementsList.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\AchievementsList.cs",
+              "RelativeDocumentMoniker": "AchievementsList.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\AchievementsList.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "AchievementsList.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T20:02:01.665Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AcademicDegree.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\AcademicDegree.cs",
+              "RelativeDocumentMoniker": "AcademicDegree.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\AcademicDegree.cs",
+              "RelativeToolTip": "AcademicDegree.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T19:39:20.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:28:03.868Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T05:23:42.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AchievementsList.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\AchievementsList.cs",
+              "RelativeDocumentMoniker": "AchievementsList.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\AchievementsList.cs",
+              "RelativeToolTip": "AchievementsList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T20:03:28.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IntermediateEnglishCertificate.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\IntermediateEnglishCertificate.cs",
+              "RelativeDocumentMoniker": "IntermediateEnglishCertificate.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\IntermediateEnglishCertificate.cs",
+              "RelativeToolTip": "IntermediateEnglishCertificate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:45:38.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Gazprombank.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Gazprombank.cs",
+              "RelativeDocumentMoniker": "Gazprombank.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Gazprombank.cs",
+              "RelativeToolTip": "Gazprombank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T19:50:04.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IBankService.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\IBankService.cs",
+              "RelativeDocumentMoniker": "IBankService.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\IBankService.cs",
+              "RelativeToolTip": "IBankService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T18:16:41.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AchievementsList.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\AchievementsList.Designer.cs",
+              "RelativeDocumentMoniker": "AchievementsList.Designer.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\AchievementsList.Designer.cs",
+              "RelativeToolTip": "AchievementsList.Designer.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAASwD4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T20:09:40.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Sberbank.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Sberbank.cs",
+              "RelativeDocumentMoniker": "Sberbank.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Sberbank.cs",
+              "RelativeToolTip": "Sberbank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T19:49:52.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EmployeesList.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EmployeesList.Designer.cs",
+              "RelativeDocumentMoniker": "EmployeesList.Designer.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\EmployeesList.Designer.cs",
+              "RelativeToolTip": "EmployeesList.Designer.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAASwEQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:33:53.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Manager.cs",
+              "RelativeDocumentMoniker": "Manager.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Manager.cs",
+              "RelativeToolTip": "Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T18:24:48.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:23:52.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Form2.resx",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form2.resx",
+              "RelativeDocumentMoniker": "Form2.resx",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form2.resx",
+              "RelativeToolTip": "Form2.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-17T20:18:38.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAqwFEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:23:01.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form1.resx",
+              "RelativeDocumentMoniker": "Form1.resx",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Form1.resx",
+              "RelativeToolTip": "Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-11T05:23:17.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:25:47.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Scientist.cs",
+              "DocumentMoniker": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Scientist.cs",
+              "RelativeDocumentMoniker": "Scientist.cs",
+              "ToolTip": "C:\\Users\\000\\source\\repos\\LABSIXAIS\\Scientist.cs",
+              "RelativeToolTip": "Scientist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T18:25:05.374Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+C:\Users\000\source\repos\LABSIXAIS\bin\Debug\LABSIXAIS.exe.config
+C:\Users\000\source\repos\LABSIXAIS\bin\Debug\LABSIXAIS.exe
+C:\Users\000\source\repos\LABSIXAIS\bin\Debug\LABSIXAIS.pdb
+C:\Users\000\source\repos\LABSIXAIS\obj\Debug\LABSIXAIS.csproj.AssemblyReference.cache
+C:\Users\000\source\repos\LABSIXAIS\obj\Debug\LABSIXAIS.Form1.resources
+C:\Users\000\source\repos\LABSIXAIS\obj\Debug\LABSIXAIS.Properties.Resources.resources
+C:\Users\000\source\repos\LABSIXAIS\obj\Debug\LABSIXAIS.csproj.GenerateResource.cache
+C:\Users\000\source\repos\LABSIXAIS\obj\Debug\LABSIXAIS.csproj.CoreCompileInputs.cache
+C:\Users\000\source\repos\LABSIXAIS\obj\Debug\LABSIXAIS.exe
+C:\Users\000\source\repos\LABSIXAIS\obj\Debug\LABSIXAIS.pdb
